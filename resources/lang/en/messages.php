@@ -538,7 +538,7 @@ Patients from Ciudad Juárez and across the United States choose us for personal
         'about' => 'About Us',
         'technology' => 'Technology',
         'dental_tourism' => 'Dental Tourism',
-        'home' => 'Home - Nucleo Dental',
+        'home' => 'Dentist in Ciudad Juárez | Núcleo Dental',
         'meet_doctors' => 'Meet Doctors',
 
     ],

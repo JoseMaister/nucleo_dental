@@ -559,7 +559,7 @@ $messages = [
         'meet_doctors' => 'Conoce a los Doctores',
         'technology' => 'Tecnología',
         'dental_tourism' => 'Turismo Dental',
-        'home' => 'Inicio - Nucleo Dental',
+        'home' => 'Dentista en Ciudad Juárez | Núcleo Dental',
     ],
     'services_hero' => [
         'title' => 'NUESTROS SERVICIOS DENTALES',

@@ -14,10 +14,55 @@
     <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('images/logo.jpeg') }}">
     <link rel="manifest" href="{{ asset('site.webmanifest') }}">
     <meta name="theme-color" content="#ffffff">
-    <title>@yield('title', 'Nucleo Dental')</title>
-    @hasSection('meta_description')
-    <meta name="description" content="@yield('meta_description')">
-    @endif
+    @php
+        $seoRoute = optional(request()->route())->getName();
+        $seoLocale = app()->getLocale() === 'es' ? 'es' : 'en';
+        $seoTitle = trim($__env->yieldContent('title', __('messages.page_titles.home')));
+        $seoDescriptions = config('seo.descriptions.' . $seoLocale, []);
+        $seoDescription = trim($__env->yieldContent('meta_description'));
+        if ($seoDescription === '') {
+            $seoDescription = $seoDescriptions[$seoRoute] ?? ($seoLocale === 'es'
+                ? 'Conoce los servicios dentales de Núcleo Dental en Ciudad Juárez. Agenda una consulta con nuestro equipo.'
+                : 'Explore dental care at Núcleo Dental in Ciudad Juárez. Contact our team to schedule a consultation.');
+        }
+        $seoPath = request()->getPathInfo();
+        $seoCanonical = rtrim(config('seo.base_url'), '/') . '/' . ltrim($seoPath, '/');
+        $seoEnglishUrl = \Mcamara\LaravelLocalization\Facades\LaravelLocalization::getLocalizedURL('en', $seoCanonical, [], true);
+        $seoSpanishUrl = \Mcamara\LaravelLocalization\Facades\LaravelLocalization::getLocalizedURL('es', $seoCanonical, [], true);
+    @endphp
+    <title>{{ $seoTitle }}</title>
+    <meta name="description" content="{{ $seoDescription }}">
+    <link rel="canonical" href="{{ $seoCanonical }}">
+    <link rel="alternate" hreflang="en" href="{{ $seoEnglishUrl }}">
+    <link rel="alternate" hreflang="es" href="{{ $seoSpanishUrl }}">
+    <link rel="alternate" hreflang="x-default" href="{{ $seoEnglishUrl }}">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Núcleo Dental">
+    <meta property="og:locale" content="{{ $seoLocale === 'es' ? 'es_MX' : 'en_US' }}">
+    <meta property="og:title" content="{{ $seoTitle }}">
+    <meta property="og:description" content="{{ $seoDescription }}">
+    <meta property="og:url" content="{{ $seoCanonical }}">
+    <meta property="og:image" content="{{ rtrim(config('seo.base_url'), '/') . '/images/logo.jpeg' }}">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="{{ $seoTitle }}">
+    <meta name="twitter:description" content="{{ $seoDescription }}">
+    <script type="application/ld+json">
+        {!! json_encode([
+            '@context' => 'https://schema.org',
+            '@type' => 'Dentist',
+            'name' => 'Núcleo Dental',
+            'url' => rtrim(config('seo.base_url'), '/') . '/',
+            'image' => rtrim(config('seo.base_url'), '/') . '/images/logo.jpeg',
+            'telephone' => ['+1-915-308-0101', '+52-656-625-9250'],
+            'address' => [
+                '@type' => 'PostalAddress',
+                'addressLocality' => 'Ciudad Juárez',
+                'addressRegion' => 'Chihuahua',
+                'addressCountry' => 'MX',
+            ],
+        ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) !!}
+    </script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
     

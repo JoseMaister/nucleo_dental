@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', __('messages.meet_dr_moran.meta_title') . ' - ' . config('app.name'))
+@section('title', __('messages.meet_dr_moran.meta_title') . ' | Núcleo Dental')
 
 @section('content')
 <main class="bg-slate-50 min-h-screen">

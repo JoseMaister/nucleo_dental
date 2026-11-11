@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', __('messages.services_detail.porcelain_veneers.title') . ' - ' . config('app.name'))
+@section('title', __('messages.services_detail.porcelain_veneers.title') . ' | Núcleo Dental')
 
 @section('content')
 <main>

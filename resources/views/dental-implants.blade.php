@@ -3,7 +3,7 @@
 @endphp
 @extends('layouts.app')
 
-@section('title', __('messages.dental_implants.hero.headline') . ' - ' . config('app.name'))
+@section('title', __('messages.dental_implants.hero.headline') . ' | Núcleo Dental')
 
 @section('content')
 

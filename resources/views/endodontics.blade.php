@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', __('messages.root_canal.hero.page_title') . ' - ' . config('app.name'))
+@section('title', __('messages.root_canal.hero.page_title') . ' | Núcleo Dental')
 
 @section('content')
 

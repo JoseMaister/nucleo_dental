@@ -105,3 +105,34 @@ Route::group([
     // Contact Form Submission
     Route::post('contact', [ContactController::class, 'submit'])->name('contact.submit');
 });
+
+Route::get('/sitemap.xml', function () {
+    $publicRoutes = [
+        'home', 'about', 'technology', 'services', 'financing', 'contact',
+        'transportation', 'dental-tourism', 'blog-educativo',
+        'dental-implants-landing', 'full-arch-implants-landing', 'endodontics-landing',
+        'safety', 'gallery', 'meet-doctors', 'dr-ernesto-moran',
+        'dental-implants', 'zygomatic-implants', 'full-mouth-restoration',
+        'full-arch-implants', 'cosmetic-dentistry', 'porcelain-veneers',
+        'crowns-and-bridges', 'dentures', 'snap-on-dentures', 'orthodontics',
+        'pediatric-dentistry', 'periodontal-treatment', 'maxillofacial-surgery',
+        'endodontics', 'bone-grafting', 'general-dentistry', 'sedation-dentistry',
+    ];
+
+    $entries = collect($publicRoutes)
+        ->filter(fn ($name) => Route::has($name))
+        ->map(function ($name) {
+            $currentUrl = route($name);
+            $englishPath = \Mcamara\LaravelLocalization\Facades\LaravelLocalization::getLocalizedURL('en', $currentUrl, [], true);
+            $spanishPath = \Mcamara\LaravelLocalization\Facades\LaravelLocalization::getLocalizedURL('es', $currentUrl, [], true);
+
+            return [
+                'en' => rtrim(config('seo.base_url'), '/') . parse_url($englishPath, PHP_URL_PATH),
+                'es' => rtrim(config('seo.base_url'), '/') . parse_url($spanishPath, PHP_URL_PATH),
+            ];
+        });
+
+    return response()
+        ->view('sitemap', ['entries' => $entries])
+        ->header('Content-Type', 'application/xml; charset=UTF-8');
+})->name('sitemap');
