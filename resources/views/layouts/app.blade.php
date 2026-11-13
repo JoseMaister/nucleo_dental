@@ -90,9 +90,39 @@
             <img src="{{ asset('images/logo.jpeg') }}" alt="Núcleo Dental" class="h-12">
         </a>
         @if(!isset($hideNav) || !$hideNav)
-        <!-- Mobile button -->
-        <div class="md:hidden">
-            <button id="mobile-menu-button" class="text-gray-700 hover:text-indigo-600 focus:outline-none">
+        <!-- Mobile controls (Language + Menu button) -->
+        <div class="flex items-center gap-2.5 md:hidden">
+            <!-- Language switcher (Mobile header) -->
+            <div class="relative flex-shrink-0 lang-dropdown-container">
+                <button type="button" class="lang-dropdown-btn flex items-center gap-1.5 border border-gray-200 bg-white px-2.5 py-1.5 rounded-lg text-xs font-semibold text-gray-700 hover:bg-gray-50 active:bg-gray-100 transition shadow-xs focus:outline-none">
+                    @if(app()->getLocale() === 'es')
+                        <img src="https://flagcdn.com/w20/mx.png" alt="MX" class="w-4 h-3 rounded-xs object-cover">
+                        <span>ES</span>
+                    @else
+                        <img src="https://flagcdn.com/w20/us.png" alt="US" class="w-4 h-3 rounded-xs object-cover">
+                        <span>EN</span>
+                    @endif
+                    <i class="fas fa-chevron-down text-[9px] text-gray-400"></i>
+                </button>
+
+                <div class="lang-dropdown-menu hidden absolute right-0 mt-2 w-36 bg-white rounded-xl shadow-xl border border-gray-100 py-1.5 z-50">
+                    @foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+                        <a href="{{ LaravelLocalization::getLocalizedURL($localeCode, null, [], true) }}"
+                           class="flex items-center gap-2.5 px-3.5 py-2 text-xs font-medium text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition {{ app()->getLocale() === $localeCode ? 'bg-indigo-50/70 text-indigo-700 font-semibold' : '' }}">
+                            @if($localeCode === 'es')
+                                <img src="https://flagcdn.com/w20/mx.png" alt="Español" class="w-4 h-3 rounded-xs object-cover">
+                                <span>Español (ES)</span>
+                            @else
+                                <img src="https://flagcdn.com/w20/us.png" alt="English" class="w-4 h-3 rounded-xs object-cover">
+                                <span>English (EN)</span>
+                            @endif
+                        </a>
+                    @endforeach
+                </div>
+            </div>
+
+            <!-- Mobile button -->
+            <button id="mobile-menu-button" class="p-1.5 text-gray-700 hover:text-indigo-600 focus:outline-none" aria-label="Menu">
                 <i class="fas fa-bars text-2xl"></i>
             </button>
         </div>
@@ -207,28 +237,28 @@
             </a>
 
             <!-- Language switcher -->
-            <div class="relative flex-shrink-0">
-                <button id="languageDropdown" class="flex items-center gap-2 border px-3 py-1 rounded hover:bg-gray-100">
+            <div class="relative flex-shrink-0 lang-dropdown-container">
+                <button type="button" class="lang-dropdown-btn flex items-center gap-2 border border-gray-200 px-3 py-1.5 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-50 transition shadow-xs focus:outline-none">
                     @if(app()->getLocale() === 'es')
-                        <img src="https://flagcdn.com/w20/mx.png" class="w-5 h-4">
+                        <img src="https://flagcdn.com/w20/mx.png" alt="Español" class="w-5 h-4 rounded-xs">
                         <span>ES</span>
                     @else
-                        <img src="https://flagcdn.com/w20/us.png" class="w-5 h-4">
+                        <img src="https://flagcdn.com/w20/us.png" alt="English" class="w-5 h-4 rounded-xs">
                         <span>EN</span>
                     @endif
-                    <i class="fas fa-chevron-down text-xs"></i>
+                    <i class="fas fa-chevron-down text-xs text-gray-400"></i>
                 </button>
 
-                <div id="lang-menu" class="hidden absolute right-0 mt-2 w-28 bg-white rounded-md shadow-lg z-50">
+                <div class="lang-dropdown-menu hidden absolute right-0 mt-2 w-36 bg-white rounded-xl shadow-xl border border-gray-100 py-1.5 z-50">
                     @foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
                         <a href="{{ LaravelLocalization::getLocalizedURL($localeCode, null, [], true) }}"
-                           class="flex items-center gap-2 px-4 py-2 text-sm hover:bg-gray-100 {{ app()->getLocale() === $localeCode ? 'bg-gray-100' : '' }}">
+                           class="flex items-center gap-2.5 px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition {{ app()->getLocale() === $localeCode ? 'bg-indigo-50/70 text-indigo-700 font-semibold' : '' }}">
                             @if($localeCode === 'es')
-                                <img src="https://flagcdn.com/w20/mx.png" class="w-5 h-4">
-                                <span>ES</span>
+                                <img src="https://flagcdn.com/w20/mx.png" alt="Español" class="w-4 h-3 rounded-xs">
+                                <span>Español</span>
                             @else
-                                <img src="https://flagcdn.com/w20/us.png" class="w-5 h-4">
-                                <span>EN</span>
+                                <img src="https://flagcdn.com/w20/us.png" alt="English" class="w-4 h-3 rounded-xs">
+                                <span>English</span>
                             @endif
                         </a>
                     @endforeach
@@ -246,28 +276,28 @@
             </a>
             
             <!-- Language switcher -->
-            <div class="relative flex-shrink-0">
-                <button id="languageDropdown" class="flex items-center gap-2 border px-3 py-1 rounded hover:bg-gray-100">
+            <div class="relative flex-shrink-0 lang-dropdown-container">
+                <button type="button" class="lang-dropdown-btn flex items-center gap-2 border border-gray-200 px-3 py-1.5 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-50 transition shadow-xs focus:outline-none">
                     @if(app()->getLocale() === 'es')
-                        <img src="https://flagcdn.com/w20/mx.png" class="w-5 h-4">
+                        <img src="https://flagcdn.com/w20/mx.png" alt="Español" class="w-5 h-4 rounded-xs">
                         <span>ES</span>
                     @else
-                        <img src="https://flagcdn.com/w20/us.png" class="w-5 h-4">
+                        <img src="https://flagcdn.com/w20/us.png" alt="English" class="w-5 h-4 rounded-xs">
                         <span>EN</span>
                     @endif
-                    <i class="fas fa-chevron-down text-xs"></i>
+                    <i class="fas fa-chevron-down text-xs text-gray-400"></i>
                 </button>
 
-                <div id="lang-menu" class="hidden absolute right-0 mt-2 w-28 bg-white rounded-md shadow-lg z-50">
+                <div class="lang-dropdown-menu hidden absolute right-0 mt-2 w-36 bg-white rounded-xl shadow-xl border border-gray-100 py-1.5 z-50">
                     @foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
                         <a href="{{ LaravelLocalization::getLocalizedURL($localeCode, null, [], true) }}"
-                           class="flex items-center gap-2 px-4 py-2 text-sm hover:bg-gray-100 {{ app()->getLocale() === $localeCode ? 'bg-gray-100' : '' }}">
+                           class="flex items-center gap-2.5 px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition {{ app()->getLocale() === $localeCode ? 'bg-indigo-50/70 text-indigo-700 font-semibold' : '' }}">
                             @if($localeCode === 'es')
-                                <img src="https://flagcdn.com/w20/mx.png" class="w-5 h-4">
-                                <span>ES</span>
+                                <img src="https://flagcdn.com/w20/mx.png" alt="Español" class="w-4 h-3 rounded-xs">
+                                <span>Español</span>
                             @else
-                                <img src="https://flagcdn.com/w20/us.png" class="w-5 h-4">
-                                <span>EN</span>
+                                <img src="https://flagcdn.com/w20/us.png" alt="English" class="w-4 h-3 rounded-xs">
+                                <span>English</span>
                             @endif
                         </a>
                     @endforeach
@@ -586,51 +616,45 @@
             }
         });
 
-        // Language dropdown functionality
+        // Language dropdown functionality (Desktop, Mobile Header, Landing)
         document.addEventListener('DOMContentLoaded', function() {
-            const langBtn = document.getElementById('languageDropdown');
-            const langMenu = langBtn ? langBtn.nextElementSibling : null;
-            
-            if (langBtn && langMenu) {
-                // Toggle menu on button click
-                langBtn.addEventListener('click', function(e) {
-                    e.stopPropagation();
-                    langMenu.classList.toggle('hidden');
-                });
+            const containers = document.querySelectorAll('.lang-dropdown-container');
 
-                // Close menu when clicking outside
-                document.addEventListener('click', function(e) {
-                    if (!langMenu.contains(e.target) && e.target !== langBtn) {
-                        langMenu.classList.add('hidden');
+            containers.forEach(container => {
+                const btn = container.querySelector('.lang-dropdown-btn');
+                const menu = container.querySelector('.lang-dropdown-menu');
+
+                if (btn && menu) {
+                    btn.addEventListener('click', function(e) {
+                        e.stopPropagation();
+                        // Close any other open language dropdown menus
+                        document.querySelectorAll('.lang-dropdown-menu').forEach(otherMenu => {
+                            if (otherMenu !== menu) otherMenu.classList.add('hidden');
+                        });
+                        menu.classList.toggle('hidden');
+                    });
+                }
+            });
+
+            // Close dropdowns and menus when clicking outside
+            document.addEventListener('click', function(e) {
+                // Close language menus
+                document.querySelectorAll('.lang-dropdown-container').forEach(container => {
+                    if (!container.contains(e.target)) {
+                        const menu = container.querySelector('.lang-dropdown-menu');
+                        if (menu) menu.classList.add('hidden');
                     }
                 });
 
-                // Close menu when a language is selected
-                const langOptions = langMenu.querySelectorAll('a');
-                langOptions.forEach(option => {
-                    option.addEventListener('click', function() {
-                        langMenu.classList.add('hidden');
-                    });
-                });
-            }
-        });
-
-        // Close dropdowns when clicking anywhere on mobile
-        document.addEventListener('click', function(e) {
-            const langMenu = document.querySelector('.absolute.right-0.mt-2');
-            const langBtn = document.getElementById('languageDropdown');
-            const mobileMenu = document.getElementById('mobile-menu');
-            const mobileMenuBtn = document.getElementById('mobile-menu-button');
-            
-            // Close language dropdown if clicking outside
-            if (langMenu && !langMenu.contains(e.target) && e.target !== langBtn) {
-                langMenu.classList.add('hidden');
-            }
-            
-            // Close mobile menu if clicking outside
-            if (mobileMenu && !mobileMenu.contains(e.target) && e.target !== mobileMenuBtn && !e.target.closest('#mobile-menu-button')) {
-                mobileMenu.classList.add('hidden');
-            }
+                // Close mobile navigation drawer if clicking outside
+                const mobileMenu = document.getElementById('mobile-menu');
+                const mobileMenuBtn = document.getElementById('mobile-menu-button');
+                if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                    if (!mobileMenu.contains(e.target) && mobileMenuBtn && !mobileMenuBtn.contains(e.target) && !e.target.closest('#mobile-menu-button')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
         });
     </script>
 </body>
