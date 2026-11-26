@@ -239,9 +239,9 @@
                 </p>
 
                 <div class="space-y-4 text-gray-600 text-base leading-relaxed mb-8">
-                    <p>{{!! __('messages.meet_doctors.julio_spotlight.bio_1') !!}}</p>
-                    <p>{{!! __('messages.meet_doctors.julio_spotlight.bio_2') !!}}</p>
-                    <p>{{!! __('messages.meet_doctors.julio_spotlight.bio_3') !!}}</p>
+                    <p>{!! __('messages.meet_doctors.julio_spotlight.bio_1') !!}</p>
+                    <p>{!! __('messages.meet_doctors.julio_spotlight.bio_2') !!}</p>
+                    <p>{!! __('messages.meet_doctors.julio_spotlight.bio_3') !!}</p>
                     
                 </div>
 
@@ -638,30 +638,16 @@ $adrianaEscalanteContent = __('messages.team.adriana_escalante.content');
 @endphp
 
 
+
+{{-- 1. Dra. Adriana Escalante --}}
 <x-doctor-profile 
-    :imageUrl="asset('images/SAM_0004_JPG.avif')"
-    :name="__('messages.team.jose.name')"
-    :specialties="$joseSpecialties"
-    :content="$joseContent"
-    :sections="$joseSections"
+    :imageUrl="asset('images/IMG_100198.webp')"
+    :name="$adrianaEscalanteName"
+    :specialties="$adrianaEscalanteSpecialties"
+    :content="$adrianaEscalanteContent"
 />
 
-<x-doctor-profile 
-    :imageUrl="asset('images/IMG_1685.jpg')"
-    :name="__('messages.team.sandra.name')"
-    :specialties="$sandraSpecialties"
-    :content="$sandraContent"
-    :sections="$sandraSections"
-/>
-
-<x-doctor-profile 
-    :imageUrl="asset('images/liliana.avif')"
-    :name="$lilianaName"
-    :specialties="$lilianaSpecialties"
-    :content="$lilianaContent"
-    :sections="$lilianaSections"
-/>
-
+{{-- 2. Dra. Adriana Armendariz --}}
 <x-doctor-profile 
     :imageUrl="asset('images/IMG_100183.webp')"
     :name="$adrianaArmendarizName"
@@ -670,16 +656,16 @@ $adrianaEscalanteContent = __('messages.team.adriana_escalante.content');
     :sections="$adrianaArmendarizSections"
 />
 
+{{-- 3. Dra. Valaria Assiram Trimmer Duarte --}}
 <x-doctor-profile 
-    :imageUrl="asset('images/IMG_100187.webp')"
-    :name="$loriName"
-    :specialties="$loriSpecialties"
-    :content="$loriContent"
-    :sections="[]"
+    :imageUrl="asset('images/valeria.webp')"
+    :name="$valeriaName"
+    :specialties="$valeriaSpecialties"
+    :content="$valeriaContent"
+    :sections="$valeriaSections"
 />
 
-
-
+{{-- 4. Dra. Paloma Eguiarte --}}
 <x-doctor-profile 
     :imageUrl="asset('images/IMG_100181.webp')"
     :name="$palomaName"
@@ -692,19 +678,42 @@ $adrianaEscalanteContent = __('messages.team.adriana_escalante.content');
     ]"
 />
 
+{{-- 5. Dra. Liliana Estrada --}}
 <x-doctor-profile 
-    :imageUrl="asset('images/valeria.webp')"
-    :name="$valeriaName"
-    :specialties="$valeriaSpecialties"
-    :content="$valeriaContent"
-    :sections="$valeriaSections"
+    :imageUrl="asset('images/liliana.avif')"
+    :name="$lilianaName"
+    :specialties="$lilianaSpecialties"
+    :content="$lilianaContent"
+    :sections="$lilianaSections"
 />
+
+{{-- 6. Dra. Sandra Luz Torres Guevara --}}
 <x-doctor-profile 
-    :imageUrl="asset('images/IMG_100198.webp')"
-    :name="$adrianaEscalanteName"
-    :specialties="$adrianaEscalanteSpecialties"
-    :content="$adrianaEscalanteContent"
+    :imageUrl="asset('images/IMG_1685.jpg')"
+    :name="__('messages.team.sandra.name')"
+    :specialties="$sandraSpecialties"
+    :content="$sandraContent"
+    :sections="$sandraSections"
 />
+
+{{-- 7. Dr. Jose Luis Trejo --}}
+<x-doctor-profile 
+    :imageUrl="asset('images/SAM_0004_JPG.avif')"
+    :name="__('messages.team.jose.name')"
+    :specialties="$joseSpecialties"
+    :content="$joseContent"
+    :sections="$joseSections"
+/>
+
+{{-- 8. Lori Shapiro --}}
+<x-doctor-profile 
+    :imageUrl="asset('images/IMG_100187.webp')"
+    :name="$loriName"
+    :specialties="$loriSpecialties"
+    :content="$loriContent"
+    :sections="[]"
+/>
+
 
 <section class="py-24 bg-indigo-900 text-white text-center">
     <div class="max-w-4xl mx-auto px-6">

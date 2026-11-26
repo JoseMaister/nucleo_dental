@@ -266,7 +266,7 @@ $messages = [
     'subtitle' => 'From routine and restorative dentistry to dental implants, cosmetic transformations, orthodontics, periodontics, oral surgery, and full-mouth rehabilitation—our experienced specialists provide coordinated, high-quality care under one roof in Ciudad Juárez.<br><br><strong>World-class dentistry with premium materials, advanced technology, and seamless cross-border support for patients from the U.S. and Mexico.</strong>',
     'cta_primary' => 'Schedule Your Consultation',
     'cta_secondary' => 'Explore Our Services',
-    'financing_badge' => 'SMILE NOW, PAY LATER',
+    'financing_badge' => 'A HEALTHY SMILE STARTS HERE',
     'phone' => [
         'us' => '+1 (915) 308 - 0101',
         'mx' => '+52 (656) 625 - 9250'
@@ -816,32 +816,33 @@ teeth, creating a beautifully balanced and natural-looking smile.'
             ]
         ]
     ],
-    'financing_payment' => [
-        'title1' => 'Payment',
-        'title2' => 'Options',
-        'subtitle' => 'Flexible Payment Solutions',
-        'description' => "<p class='text-gray-600 text-[16px] leading-tight'>Affordable dental care with flexible payment options and complete transparency.</p>\n\n<p class='text-gray-600 text-[16px] leading-tight'>At Núcleo Dental, we believe high-quality dental care should be clear, accessible, and free of confusion.</p>\n\n<p class='text-gray-600 text-[16px] leading-tight'>All services are paid directly to the clinic. We do not accept dental insurance; however, we are happy to assist patients with completing and submitting the required documentation for insurance reimbursement purposes. Any follow-up, approval, or reimbursement process is handled directly between the patient and their insurance provider.</p>\n\n<p class='text-gray-600 text-[16px] leading-tight'>We also offer flexible payment options designed to provide peace of mind and make treatment more accessible for patients from both Mexico and the United States.</p>\n\n<p class='text-gray-600 text-[16px] leading-tight'>Our team is here to guide you and answer any questions, ensuring a transparent and stress-free experience.</p>",
-        'transparent_care' => 'Transparent Care',
-        'transparent_care_desc' => 'We believe high-quality dental care should be clear, accessible, and free of confusion.',
-        'direct_payment' => 'Direct Payment',
-        'direct_payment_desc' => 'All services are paid directly to the clinic for greater transparency.',
-        'insurance_support' => 'Insurance Support',
-        'insurance_support_desc' => "We assist with documentation for reimbursements, though we don't accept insurance directly.",
-        'flexible_options' => 'Flexible Options',
-        'flexible_options_desc' => 'Payment plans designed for patients from Mexico and the United States.',
-        'important_info' => 'Important Information',
-        'accepted_methods' => 'Accepted Payment Methods',
-        'methods' => [
-            'Credit/Debit Cards (Visa, Mastercard, Amex)',
-            'Cash',
-            'Bank Transfers',
-            'Payment Plans',
-            'Dental Insurance'
-        ],
-        'help_title' => 'Need Help?',
-        'help_text' => 'Contact us to discuss payment options that work for you.',
-        'contact_us' => 'Contact Us'
+    
+'financing_payment' => [
+    'title1' => 'Payment',
+    'title2' => 'Options',
+    'subtitle' => 'Flexible Payment Solutions',
+    'description' => "<p class='text-gray-600 text-[16px] leading-tight'>Before treatment begins, we’ll review your estimate with you and explain what’s included.</p>\n\n<p class='text-gray-600 text-[16px] leading-tight'>You pay Núcleo Dental directly for your care. We accept all major credit cards, including Discover.</p>\n\n<p class='text-gray-600 text-[16px] leading-tight'>Núcleo Dental is an out-of-network, out-of-country dental clinic for U.S. insurance plans. If you’d like to request reimbursement, we can help you complete and submit the paperwork.</p>\n\n<p class='text-gray-600 text-[16px] leading-tight'>Your insurance company reviews the claim and sends any reimbursement directly to you.</p>\n\n<p class='text-gray-600 text-[16px] leading-tight'>For questions about eligibility or claim status, please contact your insurer.</p>",
+    'transparent_care' => 'Transparent Care',
+    'transparent_care_desc' => 'We believe high-quality dental care should be clear, accessible, and free of confusion.',
+    'direct_payment' => 'Direct Payment',
+    'direct_payment_desc' => 'All services are paid directly to the clinic for greater transparency.',
+    'insurance_support' => 'Insurance Support',
+    'insurance_support_desc' => "We assist with documentation for reimbursements, though we don't accept insurance directly.",
+    'flexible_options' => 'Flexible Options',
+    'flexible_options_desc' => 'Payment plans designed for patients from Mexico and the United States.',
+    'important_info' => 'Important Information',
+    'accepted_methods' => 'Accepted Payment Methods',
+    'methods' => [
+        'Credit and debit cards including Visa, Mastercard, American Express, and Discover',
+        'Cash',
+        'Zelle',
+        'Cashier’s checks'
     ],
+    'help_title' => 'Questions About Payment?',
+    'help_text' => 'Our team is happy to answer questions about your treatment estimate, accepted payment methods, or insurance reimbursement paperwork.',
+    'contact_us' => 'Contact Us'
+],
+
     'financing_insurance' => [
         'title1' => 'Insurance',
         'title2' => 'Partners',
@@ -886,19 +887,23 @@ teeth, creating a beautifully balanced and natural-looking smile.'
         'help_text' => 'Our team is ready to assist you before your appointment.',
         'contact_us' => 'Contact Us'
     ],
-    'financing_banner' => [
-        'title' => 'Learn About Our Payment Plans',
-        'cta' => 'Call us about financing'
-    ],
-    'financing_hero' => [
-        'title1' => 'SMILE NOW,',
-        'title2' => 'PAY LATER',
-        'title3' => ':)',
-        'subtitle' => 'Affordable dental care with <strong>flexible payment</strong> options designed for your comfort and peace of mind.',
-        'description1' => 'At Núcleo Dental, we believe <strong>everyone deserves a healthy, confident smile without financial stress.</strong>',
-        'description2' => "That's why <strong>we offer simple financing plans</strong>, monthly payment options, and cross border benefits for U.S. and Mexican patients alike.",
-        'description3' => 'Our team will guide you through every step to make <strong>treatment accessible and worry free.</strong>'
-    ],
+   
+'financing_banner' => [
+    'title' => 'Know Your Treatment Costs',
+    'cta' => 'Call Us About Costs & Payment Methods'
+],
+
+   
+'financing_hero' => [
+    'title1' => 'A HEALTHY SMILE',
+    'title2' => 'STARTS WITH A CLEAR PLAN',
+    'title3' => '',
+    'subtitle' => 'Quality dental care at an affordable price in Ciudad Juárez.',
+    'description1' => 'At Núcleo Dental, we’ll walk you through your treatment options and explain the costs before you begin, so you can decide what’s right for you. <strong>We accept all major credit cards, including Discover.</strong>',
+    'description2' => 'Whether you live nearby or are traveling from the U.S., our patient care team is here to answer your questions and help you plan your visit.',
+    'description3' => ''
+],
+
     'restorative' => [
         'title' => 'Restorative Dentistry',
         'treatments' => [
@@ -949,10 +954,12 @@ Our specialists will evaluate your oral health and explain which option can prov
             'question' => 'Will I need to pay upfront for treatment?',
             'answer' => "<p>For most treatment plans, 50% is due when treatment begins. The remaining balance can be paid as your treatment progresses and must be paid in full when your treatment is completed.</p><p class='mt-3'>You will receive a clear estimate before beginning treatment, and our team will explain the costs and payment schedule so you know exactly what to expect. Payment is required directly to Núcleo Dental at the time services are provided.</p><p class='mt-3'>We accept cash, cashier's checks, bank transfers, and most major credit and debit cards. Please note that we are unable to accept CareCredit or Discover in Mexico.</p>",
         ],
-        'payment_options' => [
-            'question' => 'What payment options are available?',
-            'answer' => "<p>Núcleo Dental accepts several convenient forms of payment:</p><ul class='list-disc pl-5 mt-2 space-y-1'><li>Cash or cashier's check</li><li>Bank and electronic transfers</li><li>Most major credit and debit cards</li></ul><p class='mt-3'>For most comprehensive treatment plans, 50% is due when treatment begins. The remaining balance may be paid as treatment progresses and must be paid in full by the time your treatment is completed.</p><p class='mt-3'>We do not offer traditional financing or general monthly payment plans. CareCredit cannot be used in Mexico, and we are unable to accept Discover. Our team will review your estimate and payment schedule with you before treatment begins so there are no surprises.</p>",
-        ],
+       
+'payment_options' => [
+    'question' => 'What payment options are available?',
+    'answer' => "<p>Núcleo Dental accepts several convenient forms of payment:</p><ul class='list-disc pl-5 mt-2 space-y-1'><li>Cash or cashier's check</li><li>Bank and electronic transfers</li><li>Most major credit and debit cards, including Discover</li></ul><p class='mt-3'>For most comprehensive treatment plans, 50% is due when treatment begins. The remaining balance may be paid as treatment progresses and must be paid in full by the time your treatment is completed.</p><p class='mt-3'>We do not offer traditional financing or general monthly payment plans. CareCredit cannot be used in Mexico. Our team will review your estimate and payment schedule with you before treatment begins so there are no surprises.</p>",
+],
+
         'follow_up' => [
             'question' => 'What if I need follow-up care after my treatment?',
             'answer' => "<p>Your care does not end when you leave Núcleo Dental. Before you return home, we will provide clear post-treatment instructions, including how to care for the treated area, manage discomfort, and recognize anything that may need attention.</p><p class='mt-3'>We will schedule any necessary follow-up appointments as part of your treatment plan. Once you are home, you can contact our team directly by phone, text, WhatsApp, or email with any questions or concerns. When appropriate, you may also send photos so our doctors can review your healing progress.</p><p class='mt-3'>If an in-person examination is needed, we will arrange an appointment at our clinic as soon as possible. At Núcleo Dental, we remain committed to your care throughout your treatment and recovery.</p>",
