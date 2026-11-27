@@ -380,9 +380,9 @@ Patients from Ciudad Juárez and across the United States choose us for personal
             'free_title' => 'Free Transportation',
             'free_description' => 'We offer complimentary transportation service for our international patients, ensuring you can travel comfortably between the airport, your accommodation, and our dental clinic without any additional cost.',
             'reliable_title' => 'Free, Reliable & Safe Transportation',
-            'reliable_description' => 'Our professional drivers, Edgar and Martín, provide safe and reliable transportation services. With years of experience serving dental tourism patients, they ensure you arrive safely and on time for all your appointments.',
+            'reliable_description' => 'Our professional drivers, Martín and Armando, provide safe and reliable transportation services. With years of experience serving dental tourism patients, they ensure you arrive safely and on time for all your appointments.',
             'drivers' => [
-                'edgar' => 'Edgar Ulloa',
+                'edgar' => 'Armando',
                 'martin' => 'Martín Fernández'
             ]
         ]
@@ -821,7 +821,7 @@ teeth, creating a beautifully balanced and natural-looking smile.'
     'title1' => 'Payment',
     'title2' => 'Options',
     'subtitle' => 'Flexible Payment Solutions',
-    'description' => "<p class='text-gray-600 text-[16px] leading-tight'>Before treatment begins, we’ll review your estimate with you and explain what’s included.</p>\n\n<p class='text-gray-600 text-[16px] leading-tight'>You pay Núcleo Dental directly for your care. We accept all major credit cards, including Discover.</p>\n\n<p class='text-gray-600 text-[16px] leading-tight'>Núcleo Dental is an out-of-network, out-of-country dental clinic for U.S. insurance plans. If you’d like to request reimbursement, we can help you complete and submit the paperwork.</p>\n\n<p class='text-gray-600 text-[16px] leading-tight'>Your insurance company reviews the claim and sends any reimbursement directly to you.</p>\n\n<p class='text-gray-600 text-[16px] leading-tight'>For questions about eligibility or claim status, please contact your insurer.</p>",
+    'description' => "<p class='text-gray-600 text-[16px] leading-tight'>Before treatment begins, we’ll review your estimate with you and explain what’s included.</p>\n\n<p class='text-gray-600 text-[16px] leading-tight'>You pay Núcleo Dental directly for your care. We accept all major credit cards, including Discover.</p>\n\n<p class='text-gray-800 text-[16px] font-bold leading-tight mt-4 mb-2'>Dental Insurance and Reimbursement</p>\n\n<p class='text-gray-600 text-[16px] leading-tight'>Núcleo Dental is an out-of-network, out-of-country dental clinic for U.S. insurance plans. If you’d like to request reimbursement, we can help you complete and submit the paperwork.</p>\n\n<p class='text-gray-600 text-[16px] leading-tight'>Your insurance company reviews the claim and sends any reimbursement directly to you.</p>\n\n<p class='text-gray-600 text-[16px] leading-tight'>For questions about eligibility or claim status, please contact your insurer.</p>\n\n<p class='mt-4'><a href='https://editing-postings-schema-affairs.trycloudflare.com/en/contact' class='text-indigo-600 font-semibold underline hover:text-indigo-800'>Call Us About Treatment Costs &amp; Payment Methods</a></p>",
     'transparent_care' => 'Transparent Care',
     'transparent_care_desc' => 'We believe high-quality dental care should be clear, accessible, and free of confusion.',
     'direct_payment' => 'Direct Payment',
@@ -830,7 +830,7 @@ teeth, creating a beautifully balanced and natural-looking smile.'
     'insurance_support_desc' => "We assist with documentation for reimbursements, though we don't accept insurance directly.",
     'flexible_options' => 'Flexible Options',
     'flexible_options_desc' => 'Payment plans designed for patients from Mexico and the United States.',
-    'important_info' => 'Important Information',
+    'important_info' => 'Questions About Payment?',
     'accepted_methods' => 'Accepted Payment Methods',
     'methods' => [
         'Credit and debit cards including Visa, Mastercard, American Express, and Discover',
@@ -838,6 +838,8 @@ teeth, creating a beautifully balanced and natural-looking smile.'
         'Zelle',
         'Cashier’s checks'
     ],
+    'insurance_title' => 'Dental Insurance Reimbursement',
+    'insurance_description' => 'Núcleo Dental is an out-of-network, out-of-country clinic for U.S. dental insurance plans. If you’d like to request reimbursement, we can help you complete and submit the paperwork. Your insurer determines eligibility and sends any reimbursement directly to you.',
     'help_title' => 'Questions About Payment?',
     'help_text' => 'Our team is happy to answer questions about your treatment estimate, accepted payment methods, or insurance reimbursement paperwork.',
     'contact_us' => 'Contact Us'

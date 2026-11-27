@@ -19,7 +19,7 @@
     <div class="flex flex-wrap flex-row items-center justify-center gap-6">
         <div class="flex flex-col justify-center items-center">
             <div class="w-[290px] h-[290px] rounded-full overflow-hidden relative">  
-                <img class="absolute w-full h-full object-cover" src="{{ asset('images/IMG_100192.webp') }}" alt="{{ __('messages.about.transportation.drivers.edgar') }}" style="transform: scale(1.5) translateY(16%) translateX(0%); object-position: 80% 20%;" >
+                <img class="absolute w-full h-full object-cover" src="{{ asset('images/default.jpg') }}" alt="{{ __('messages.about.transportation.drivers.edgar') }}" style="transform: scale(1.5) translateY(16%) translateX(0%); object-position: 80% 20%;" >
             </div>
             <div class="mt-4 text-2xl font-bold text-indigo-800">{{ __('messages.about.transportation.drivers.edgar') }}</div>
         </div>

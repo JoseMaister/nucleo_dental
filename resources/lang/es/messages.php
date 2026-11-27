@@ -397,9 +397,9 @@ $messages = [
             'free_title' => 'Transporte Gratis',
             'free_description' => 'Ofrecemos servicio de transporte gratuito para nuestros pacientes internacionales, asegurando que puedas viajar cómodamente entre el aeropuerto, tu hospedaje y nuestra clínica dental sin costo adicional.',
             'reliable_title' => 'Transporte Gratis, Confiable y Seguro',
-            'reliable_description' => 'Nuestros conductores profesionales, Edgar y Martín, proporcionan servicios de transporte seguros y confiables. Con años de experiencia atendiendo pacientes de turismo dental, aseguran que llegues seguro y a tiempo a todas tus citas.',
+            'reliable_description' => 'Nuestros conductores profesionales, Martín y Armando, proporcionan servicios de transporte seguros y confiables. Con años de experiencia atendiendo pacientes de turismo dental, aseguran que llegues seguro y a tiempo a todas tus citas.',
             'drivers' => [
-                'edgar' => 'Edgar Ulloa',
+                'edgar' => 'Armando',
                 'martin' => 'Martín Fernández'
             ]
         ],
@@ -902,6 +902,10 @@ $messages = [
             'Programas de financiamiento dental (con planes de pago mensuales flexibles)',
             'PayPal'
         ],
+
+'insurance_title' => 'Reembolso del Seguro Dental',
+'insurance_description' => 'Núcleo Dental es una clínica dental fuera de la red y fuera de los Estados Unidos para los planes de seguro dental estadounidenses. Si deseas solicitar un reembolso, podemos ayudarte a completar y enviar la documentación necesaria. Tu aseguradora determina si eres elegible y envía cualquier reembolso directamente a ti.',
+
         'help_title' => '¿Necesitas ayuda para elegir la mejor opción?',
         'help_text' => 'Nuestro equipo está listo para ayudarte antes de tu cita.',
         'contact_us' => 'Contáctanos'

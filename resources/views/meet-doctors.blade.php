@@ -714,6 +714,8 @@ $adrianaEscalanteContent = __('messages.team.adriana_escalante.content');
     :sections="[]"
 />
 
+{{-- PATIENT TRANSPORTATION --}}
+@include('components.AboutUs.transportation')
 
 <section class="py-24 bg-indigo-900 text-white text-center">
     <div class="max-w-4xl mx-auto px-6">
